@@ -34,13 +34,7 @@ Depend on usage of:
 
   1. Region
   2. Availability Zones
-  3. Data Center
-  ____________________
-  |                   | 
-  | Region        AZ  |
-  |                   | 
-  | AZ            AZ  |
-  |___________________|
+  3. Data Center 
 
   minimum AZ = 2
   maximum AZ = 6
